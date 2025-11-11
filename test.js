@@ -1,1 +1,3 @@
-console.log('bonjour')
+function test(){
+    alert('bonjour')
+}
